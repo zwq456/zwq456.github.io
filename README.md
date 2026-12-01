@@ -19,6 +19,17 @@ AcadHomepage
     <br>
 </p>
 
+## Local preview without Ruby
+
+```bash
+python -m pip install -r scripts/requirements-preview.txt
+python scripts/preview.py --port 4001
+```
+
+Open http://127.0.0.1:4001. When using VS Code Remote SSH, forward port 4001.
+Refresh after editing. This previews the current homepage, sidebar, navigation,
+and local SCSS/assets; use Jekyll for the complete production build and plugins.
+
 Some examples:
 - [Demo Page](https://rayeren.github.io/acad-homepage.github.io/)
 - [Personal Homepage of the author](https://rayeren.github.io/)

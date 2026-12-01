@@ -16,14 +16,11 @@ redirect_from:
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
 <span class='anchor' id='about-me'></span>
-I received the B.E degree in electronic
-information engineering from Tianjin University,
-Tianjin, China, in 2023.
-From 2023 to present, I am a Master's Student at the School of Electrical and Information Engineering, Tianjin University, advised by Associate Prof. [Jiale Cao](https://jialecao001.github.io/). Since February 2025, I have been an intern in the Foundation Model Group at MEGVII Technology.
+I am a first-year Ph.D. student at the School of Electrical and Information Engineering, Tianjin University, advised by Associate Professor [Jiale Cao](https://jialecao001.github.io/). I received my B.E. degree in electronic information engineering from Tianjin University in 2023. Since February 2025, I have been an intern in Group X of the Algorithm Department at Dexmal.
 
 
 
-My current research interests are in the areas of (1) **Embodied AI**, (2) **Open-vocabulary segmentation**, (3) **Video segmentation**.
+My current research interests are in **Embodied AI**, with a focus on **Vision-Language-Action (VLA) models** and **World Action Models (WAMs)**.
 
 
 # 🔥 News
@@ -33,6 +30,18 @@ My current research interests are in the areas of (1) **Embodied AI**, (2) **Ope
 
 
 # Publications 
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/SVA-WAM.webp' alt="SVA-WAM network architecture with video, visual-action, and action experts" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+SVA-WAM: Learning Future Representations for World Action Models via Subgoals and Visual-Action
+|**arXiv 2026**|[Paper](https://arxiv.org/abs/2611.40464)|[Project](https://zwq456.github.io/SVA-WAM_web/)|
+
+**Wenqi Zhu**, Fan Jia, Tiancai Wang, and Jiale Cao
+
+- <strong style="color:green">We introduce long-horizon subgoal learning and visual-action bridging to learn task-aware and robot-centric future representations for world action models, improving long-horizon manipulation and generalization in simulation and real-world environments.</strong>
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE TPAMI</div><img src='images/sed++.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
