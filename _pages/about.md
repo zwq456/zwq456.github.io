@@ -16,7 +16,7 @@ redirect_from:
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
 <span class='anchor' id='about-me'></span>
-I am a first-year Ph.D. student at the School of Electrical and Information Engineering, Tianjin University, advised by Associate Professor [Jiale Cao](https://jialecao001.github.io/). I received my B.E. degree in electronic information engineering from Tianjin University in 2023. Since February 2025, I have been an intern in Group X of the Algorithm Department at Dexmal.
+I am a first-year Ph.D. student at the School of Electrical and Information Engineering, Tianjin University, advised by Associate Professor [Jiale Cao](https://seea.tju.edu.cn/info/1117/2193.htm). I received my B.E. degree in electronic information engineering from Tianjin University in 2023. Since February 2025, I have been an intern in Group X of the Algorithm Department at Dexmal.
 
 
 
