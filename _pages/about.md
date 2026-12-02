@@ -16,7 +16,7 @@ redirect_from:
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
 <span class='anchor' id='about-me'></span>
-I am a first-year Ph.D. student at the School of Electrical and Information Engineering, Tianjin University, advised by Associate Professor [Jiale Cao](https://seea.tju.edu.cn/info/1117/2193.htm). I received my B.E. degree in electronic information engineering from Tianjin University in 2023. Since February 2025, I have been an intern in Group X of the Algorithm Department at Dexmal.
+I am a first-year Ph.D. student at the School of Electrical and Information Engineering, Tianjin University, advised by Prof. [Jiale Cao](https://seea.tju.edu.cn/info/1117/2193.htm). I received my B.E. degree in electronic information engineering from Tianjin University in 2023. Since February 2025, I have been an intern in Group X of the Algorithm Department at Dexmal.
 
 
 
@@ -82,7 +82,35 @@ Video Instance Segmentation
 </div>
 </div>
 
+# Education
+
+<ul class="education-list">
+  <li>
+    <img class="education-logo" src="images/tju.png" alt="Tianjin University logo">
+    <div>
+      <strong>Sep. 2026 – Present · Ph.D. Student</strong><br>
+      School of Electrical and Information Engineering, Tianjin University.<br>
+      Advisor: Prof. <a href="https://seea.tju.edu.cn/info/1117/2193.htm">Jiale Cao</a>.
+    </div>
+  </li>
+  <li>
+    <img class="education-logo" src="images/tju.png" alt="Tianjin University logo">
+    <div>
+      <strong>Sep. 2023 – Jun. 2026 · Master's Studies</strong><br>
+      School of Electrical and Information Engineering, Tianjin University.<br>
+      Advisor: Prof. <a href="https://seea.tju.edu.cn/info/1117/2193.htm">Jiale Cao</a>.
+    </div>
+  </li>
+  <li>
+    <img class="education-logo" src="images/tju.png" alt="Tianjin University logo">
+    <div>
+      <strong>Sep. 2019 – Jun. 2023 · B.E.</strong><br>
+      School of Electrical and Information Engineering, Tianjin University.
+    </div>
+  </li>
+</ul>
+
 # Service
-  
+
 Invited Reviewer for journals:
 - IET Image Processing

@@ -125,6 +125,37 @@ h1:before, .anchor:before {
     color: $text-color;
 }
 
+.page__content .education-list {
+    padding-left: 0;
+    list-style: none;
+
+    > li {
+        display: flex;
+        align-items: center;
+        gap: 1.25rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .education-logo {
+        width: 88px;
+        height: 64px;
+        flex-shrink: 0;
+        object-fit: contain;
+        margin: 0;
+    }
+
+    @media (max-width: 600px) {
+        > li {
+            gap: .75rem;
+        }
+
+        .education-logo {
+            width: 60px;
+            height: 48px;
+        }
+    }
+}
+
 a:focus-visible,
 button:focus-visible {
     outline: 2px solid $primary-color;
