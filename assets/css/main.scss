@@ -46,7 +46,7 @@
     align-items: center;
     flex-direction: row;
     flex-wrap: wrap;
-    border-bottom: 1px #efefef solid;
+    border-bottom: 1px $border-color solid;
     padding: 2em 0 2em 0;
     
 
@@ -57,7 +57,7 @@
         order: 2;
         img {
             max-width: 400px;
-            box-shadow: 3px 3px 6px #888;
+            box-shadow: 0 3px 12px rgba($primary-color, .16);
             object-fit: cover;
         }
     }
@@ -104,6 +104,34 @@ h1:before, .anchor:before {
     margin-top: .5em;
     margin-left: -.5em;
     color: white;
-    background-color: #00369f;
+    background-color: $primary-color;
     font-size: .8em;
+}
+
+/* Green accents on navigation, links, publication badges and profile icons. */
+.masthead {
+    border-top: 4px solid $primary-color;
+}
+
+.author__urls .fa,
+.author__urls .fas,
+.author__urls .fab,
+.author__urls .ai,
+.author__urls_sm i {
+    color: $primary-color;
+}
+
+.paper-summary {
+    color: $text-color;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid $primary-color;
+    outline-offset: 3px;
+}
+
+::selection {
+    color: #143e29;
+    background: #cee8d7;
 }

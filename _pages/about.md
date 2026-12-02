@@ -39,7 +39,7 @@ SVA-WAM: Learning Future Representations for World Action Models via Subgoals an
 
 **Wenqi Zhu**, Fan Jia, Tiancai Wang, and Jiale Cao
 
-- <strong style="color:green">We introduce long-horizon subgoal learning and visual-action bridging to learn task-aware and robot-centric future representations for world action models, improving long-horizon manipulation and generalization in simulation and real-world environments.</strong>
+- <strong class="paper-summary">We introduce long-horizon subgoal learning and visual-action bridging to learn task-aware and robot-centric future representations for world action models, improving long-horizon manipulation and generalization in simulation and real-world environments.</strong>
 </div>
 </div>
 
@@ -51,7 +51,7 @@ SED++: A Simple Encoder-Decoder for  Improved Open-Vocabulary Semantic  Segmenta
 
 **Wenqi Zhu&#42;**, Bin Xie&#42;, Jiale Cao, Jin Xie, Fahad Shahbaz Khan, and Yanwei Pang
 
-- <strong style="color:green">We introduce no-label prompt learning and CER in the encoder, which jointly improve the model’s inference speed and segmentation accuracy. In addition, we propose a lightweight temporal aggregation layer that adapts the method to video-based tasks.
+- <strong class="paper-summary">We introduce no-label prompt learning and CER in the encoder, which jointly improve the model’s inference speed and segmentation accuracy. In addition, we propose a lightweight temporal aggregation layer that adapts the method to video-based tasks.
 </strong>
 </div>
 </div>
@@ -64,7 +64,7 @@ VideoGLaMM : A Large Multimodal Model for Pixel-Level  Visual Grounding in Video
 
 Shehan Munasinghe, Hanan Gani, **Wenqi Zhu**, Jiale Cao, Eric Xing, Fahad Shahbaz Khan and Salman Khan
 
-- <strong style="color:green">We propose a multimodal model for pixel-level  visual grounding in videos and introduce a dataset with diverse multimodal annotations. Our model and dataset support various tasks, including grounded conversation generation, visual grounding, and referring video segmentation.</strong>
+- <strong class="paper-summary">We propose a multimodal model for pixel-level  visual grounding in videos and introduce a dataset with diverse multimodal annotations. Our model and dataset support various tasks, including grounded conversation generation, visual grounding, and referring video segmentation.</strong>
 </div>
 </div>
 
@@ -78,7 +78,7 @@ Video Instance Segmentation
 
 **Wenqi Zhu**, Jiale Cao, Jin Xie, Shuangming Yang, and Yanwei Pang
 
-- <strong style="color:green">To address the issue of poor model generalization caused by the alignment of learnable queries and text embeddings in existing methods, we implemented the alignment of image features and text features using Mask Pooling. Additionally, we proposed a TopK-enhanced instance matching strategy to mitigate problems such as error propagation in matching and susceptibility to noisy frames in the original matching strategy.</strong>
+- <strong class="paper-summary">To address the issue of poor model generalization caused by the alignment of learnable queries and text embeddings in existing methods, we implemented the alignment of image features and text features using Mask Pooling. Additionally, we proposed a TopK-enhanced instance matching strategy to mitigate problems such as error propagation in matching and susceptibility to noisy frames in the original matching strategy.</strong>
 </div>
 </div>
 
